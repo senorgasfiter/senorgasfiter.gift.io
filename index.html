@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEÑOR GASFITER | Gasfitería Certificada SEC</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: #f4f7fb; color: #16202a; line-height: 1.5; }
+        .top { background: #030508; color: #b0bccb; font-size: 13px; padding: 8px 0; overflow: hidden; white-space: nowrap; border-bottom: 1px solid #1e293b; }
+    .top-move { display: inline-block; padding-left: 100%; animation: deslizar 18s linear infinite; }
+    .top strong { color: #fff; }
+    @keyframes deslizar { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
+
+
+    header { background: #07090d; padding: 14px 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0095ff; position: sticky; top: 0; z-index: 99; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 20px; line-height: 1.05; }
+    .brand span:first-child { color: #fff; display: block; }
+    .brand span:last-child { color: #0095ff; display: block; }
+    .btn-wa { background: #25d366; color: #fff; padding: 10px 16px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 14px; display: inline-block; }
+    .hero { background: linear-gradient(135deg, #05070b, #0c1829); color: #fff; padding: 44px 5%; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: center; }
+    .badge { display: inline-block; background: rgba(0,149,255,0.2); border: 1px solid #0095ff; color: #5cc0ff; padding: 5px 12px; border-radius: 50px; font-size: 12px; font-weight: 700; margin-bottom: 12px; }
+    .hero h1 { font-size: 30px; line-height: 1.15; margin-bottom: 12px; }
+    .hero h1 span { color: #0095ff; }
+    .hero p { color: #b0bccb; margin-bottom: 20px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .btn-blue { background: #0095ff; color: #fff; padding: 11px 18px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; border-top: 1px solid #1e293b; padding-top: 14px; font-size: 13px; color: #b0bccb; }
+    .stats strong { display: block; color: #0095ff; font-size: 15px; }
+    .card-form { background: #10151f; border: 1px solid #1e293b; border-top: 4px solid #0095ff; padding: 20px; border-radius: 10px; }
+    .card-form h2 { font-size: 19px; margin-bottom: 4px; }
+    .card-form p { font-size: 13px; color: #b0bccb; margin-bottom: 12px; }
+    label { display: block; font-size: 13px; font-weight: 600; color: #d8e2ee; margin: 8px 0 4px; }
+    input, select, textarea { width: 100%; padding: 9px; border-radius: 6px; border: 1px solid #2b394e; background: #080b10; color: #fff; font-size: 14px; }
+    button { width: 100%; background: #25d366; color: #fff; border: none; padding: 12px; border-radius: 8px; font-size: 15px; font-weight: 700; cursor: pointer; margin-top: 12px; }
+    .sec { padding: 45px 5%; }
+    .sec h2 { text-align: center; font-size: 25px; margin-bottom: 6px; }
+    .sec .sub { text-align: center; color: #4a5568; margin-bottom: 26px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .box { background: #fff; padding: 20px; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; flex-direction: column; justify-content: space-between; }
+    .box h3 { font-size: 17px; margin: 6px 0; }
+    .box p { font-size: 14px; color: #4a5568; margin-bottom: 12px; }
+    .box a { color: #0095ff; font-weight: 700; text-decoration: none; font-size: 14px; }
+    .dark { background: #07090d; color: #fff; }
+    .dark .box { background: #10151f; border-color: #1e293b; }
+    .dark .box h3 { color: #0095ff; }
+    .dark .box p { color: #b0bccb; }
+    footer { background: #030508; color: #b0bccb; padding: 26px 5%; text-align: center; font-size: 13px; border-top: 1px solid #1e293b; }
+    .float { position: fixed; bottom: 16px; right: 16px; background: #25d366; color: #fff; padding: 11px 16px; border-radius: 50px; font-weight: 700; text-decoration: none; box-shadow: 0 4px 14px rgba(0,0,0,0.4); z-index: 99; }
+    @media (max-width: 800px) { .hero { grid-template-columns: 1fr; } .stats { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <marquee behavior="scroll" direction="left" scrollamount="5" style="background:#030508; color:#b0bccb; font-size:13px; padding:8px 0; border-bottom:1px solid #1e293b; display:block;">
+    📍 Cobertura: <strong style="color:#fff;">Todas las comunas de Santiago</strong> &nbsp;&nbsp;•&nbsp;&nbsp; 
+    🕒 Horario: <strong style="color:#fff;">10:00 a 19:00 hrs</strong> &nbsp;&nbsp;•&nbsp;&nbsp; 
+    📲 WhatsApp directo: <strong style="color:#fff;">+56 9 3343 3078</strong> &nbsp;&nbsp;•&nbsp;&nbsp; 
+    ✔ <strong style="color:#fff;">Instalador Autorizado SEC — 20 Años de Experiencia</strong>
+  </marquee>
+
+
+        <header>
+    <a href="#" class="brand">
+      <img src="logo.png" alt="SEÑOR GASFITER" style="height: 56px; width: auto; display: block;">
+    </a>
+    <a href="https://wa.me/56933433078?text=Hola,%20quiero%20más%20información" target="_blank" class="btn-wa">WhatsApp</a>
+  </header>
+  
+  
+  
+
+  <section class="hero">
+    <div>
+      <div class="badge">✔ Instalador Autorizado SEC • 20 Años de Experiencia</div>
+      <h1>Gasfitería Profesional en <span>Todo Santiago</span></h1>
+      <p>Soluciones técnicas rápidas y seguras para tu hogar o empresa. Especialistas en calefones, limpieza de sarro en agua caliente, destapes y detección de fugas.</p>
+      <div class="btns">
+        <a href="https://whatsapp.com" target="_blank" class="btn-wa">📲 Cotizar por WhatsApp</a>
+        <a href="#servicios" class="btn-blue">Ver Servicios</a>
+      </div>
+      <div class="stats">
+        <div><strong>20 Años</strong>Trayectoria comprobada</div>
+        <div><strong>Certificación SEC</strong>Normativa vigente</div>
+        <div><strong>10:00 a 19:00</strong>Todas las comunas</div>
+      </div>
+    </div>
+
+    <div class="card-form">
+      <h2>Solicita tu Cotización</h2>
+      <p>Envía tus datos directo a nuestro WhatsApp.</p>
+      <form id="waForm">
+        <label>Tu Nombre</label>
+        <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+        <label>Comuna en Santiago</label>
+        <input type="text" id="comuna" placeholder="Ej: Santiago, Maipú, Las Condes..." required>
+        <label>Servicio Requerido</label>
+        <select id="servicio">
+          <option value="Mantención de calefón">Mantención de calefón</option>
+          <option value="Limpieza de cañerías por sarro">Limpieza de cañerías obstruidas por sarro</option>
+          <option value="Instalación de calefones">Instalación de calefones</option>
+          <option value="Detección de fugas (ultrasonido y gas trazador)">Detección de fugas (ultrasonido y gas trazador)</option>
+          <option value="Destapes de alcantarillados">Destapes de alcantarillados</option>
+        </select>
+        <label>Detalle del problema</label>
+        <textarea id="detalle" rows="2" placeholder="Ej: Baja presión en agua caliente..."></textarea>
+        <button type="submit">Enviar a WhatsApp ➔</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec" id="servicios">
+    <h2>Nuestros Servicios Principales</h2>
+    <p class="sub">Atención en todas las comunas de Santiago de 10:00 a 19:00 hrs.</p>
+    <div class="grid">
+      <div class="box">
+        <div>
+          <svg width="48" height="48" viewBox="0 0 64 64" fill="none" xmlns="http://w3.org">
+  <rect x="26" y="4" width="12" height="10" rx="2" fill="#07090d" stroke="#0095ff" stroke-width="2.5"/>
+  <rect x="16" y="14" width="32" height="40" rx="5" fill="#07090d" stroke="#0095ff" stroke-width="2.5"/>
+  <rect x="24" y="21" width="16" height="12" rx="3" fill="#10151f" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M32 23 C32 23 28 27 28 29.5 C28 31.5 29.8 32.5 32 32.5 C34.2 32.5 36 31.5 36 29.5 C36 27 32 23 32 23 Z" fill="#0095ff"/>
+  <circle cx="25" cy="44" r="3" fill="#0095ff"/>
+  <circle cx="39" cy="44" r="3" fill="#0095ff"/>
+  <line x1="23" y1="54" x2="23" y2="61" stroke="#0095ff" stroke-width="3" stroke-linecap="round"/>
+  <line x1="32" y1="54" x2="32" y2="61" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="41" y1="54" x2="41" y2="61" stroke="#0095ff" stroke-width="3" stroke-linecap="round"/>
+</svg>
+
+          <h3>Mantención de Calefón</h3>
+          <p>Limpieza de quemadores, serpentín, revisión de membrana, sensores y tiraje para un funcionamiento seguro.</p>
+        </div>
+        <a href="https://whatsapp.com" target="_blank">Cotizar mantención →</a>
+      </div>
+      <div class="box">
+        <div>
+          <div style="font-size:26px">🚿</div>
+          <h3>Limpieza de Cañerías por Sarro</h3>
+          <p>Desincrustación de redes de agua caliente obstruidas por sarro y minerales. Recupera la presión sin romper muros.</p>
+        </div>
+        <a href="https://whatsapp.com" target="_blank">Cotizar limpieza →</a>
+      </div>
+      <div class="box">
+        <div>
+          <div style="font-size:26px">🛠️</div>
+          <h3>Instalación de Calefones</h3>
+          <p>Montaje certificado bajo normativa SEC para equipos tiro natural y tiro forzado, conexiones de agua, gas y ductos.</p>
+        </div>
+        <a href="https://whatsapp.com" target="_blank">Cotizar instalación →</a>
+      </div>
+      <div class="box">
+        <div>
+          <svg width="48" height="48" viewBox="0 0 64 64" fill="none" xmlns="http://w3.org">
+  <!-- Arco de los auriculares -->
+  <path d="M16 28 C16 17 23 10 32 10 C41 10 48 17 48 28" stroke="#07090d" stroke-width="4" stroke-linecap="round"/>
+  <!-- Copas de los audífonos -->
+  <rect x="11" y="24" width="8" height="14" rx="4" fill="#0095ff" stroke="#07090d" stroke-width="2"/>
+  <rect x="45" y="24" width="8" height="14" rx="4" fill="#0095ff" stroke="#07090d" stroke-width="2"/>
+  <!-- Cable hacia el sensor -->
+  <path d="M15 38 C15 46 22 48 28 48" stroke="#07090d" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Detector / Geófono de suelo -->
+  <rect x="26" y="43" width="12" height="9" rx="2" fill="#07090d" stroke="#0095ff" stroke-width="2"/>
+  <!-- Ondas de ultrasonido -->
+  <path d="M23 56 C28 59 36 59 41 56" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M27 60 C30 62 34 62 37 60" stroke="#0095ff" stroke-width="2" stroke-linecap="round"/>
+</svg>
+
+          <h3>Detección de Fugas de Agua Potable</h3>
+          <p>Localización exacta y no invasiva de filtraciones ocultas mediante ultrasonido y gas trazador.</p>
+        </div>
+        <a href="https://whatsapp.com" target="_blank">Cotizar detección →</a>
+      </div>
+      <div class="box">
+        <div>
+          <div style="font-size:26px">🌀</div>
+          <h3>Destapes de Alcantarillados</h3>
+          <p>Desobstrucción mecánica de cámaras, desagües, lavaplatos, baños y colectores domiciliarios.</p>
+        </div>
+        <a href="https://whatsapp.com" target="_blank">Cotizar destape →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark">
+    <h2>¿Por qué elegir a SEÑOR GASFITER?</h2>
+    <p class="sub" style="color:#b0bccb">Respaldo técnico real y atención directa.</p>
+    <div class="grid">
+      <div class="box">
+                <h3>🏅 20 Años de Experiencia</h3>
+        <p>Dos décadas resolviendo fallas domiciliarias y comerciales en Santiago.</p>
+      </div>
+      <div class="box">
+        <h3>🛡️ Certificación SEC</h3>
+        <p>Técnico autorizado por la Superintendencia de Electricidad y Combustibles.</p>
+      </div>
+      <div class="box">
+        <h3>🗺️ Todas las Comunas</h3>
+        <p>Cobertura completa en toda la Región Metropolitana de 10:00 a 19:00 hrs.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>SEÑOR GASFITER</strong> • WhatsApp: +56 9 3343 3078 • Todas las comunas de Santiago (10:00 a 19:00 hrs)
+  </footer>
+
+  <a href="https://whatsapp.com" target="_blank" class="float">💬 WhatsApp</a>
+
+  <script>
+    document.getElementById('waForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var n = encodeURIComponent(document.getElementById('nombre').value);
+      var c = encodeURIComponent(document.getElementById('comuna').value);
+      var s = encodeURIComponent(document.getElementById('servicio').value);
+      var d = encodeURIComponent(document.getElementById('detalle').value);
+      var msg = "Hola *SEÑOR GASFITER*, quiero cotizar:%0A👤 *Nombre:* " + n + "%0A📍 *Comuna:* " + c + "%0A🔧 *Servicio:* " + s + "%0A📝 *Detalle:* " + d;
+      window.open("https://whatsapp.com" + msg, "_blank");
+    });
+  </script>
+</body>
+</html>
+
+        
